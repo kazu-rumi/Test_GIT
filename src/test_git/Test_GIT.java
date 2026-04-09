@@ -16,6 +16,7 @@ public class Test_GIT {
     public static void main(String[] args) {
         // TODO code application logic here
         System.out.println("pertama");
+        System.out.println("ke dua");
     }
     
 }
